@@ -1,0 +1,17 @@
+.div {
+  border: 1px solid black;
+  width: 400px;
+  height: 500px;
+}
+
+.h1 {
+  color: rgb(253,104,0);
+}
+
+h3 {
+  color: rgb(30,255,41);
+}
+
+p {
+  color: gray;
+}

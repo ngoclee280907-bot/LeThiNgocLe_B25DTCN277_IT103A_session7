@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Times New Roman, sans-serif;
+}
+
+.banner {
+    width: 80%;
+    margin: 20px auto;
+    height: 100px;
+    background-color: #1eff29;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    border: 2px solid black;
+}
